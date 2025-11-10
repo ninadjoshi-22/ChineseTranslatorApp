@@ -1,0 +1,7 @@
+{
+  "name": "Chinese Language Translator",
+  "description": "A responsive app to translate your voice or text from any language into Chinese, with audio pronunciation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
